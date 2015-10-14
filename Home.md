@@ -25,7 +25,7 @@ angular-file/
 
 ##Usage
 
-###Load CSS
+####Load CSS
 
 ```html
 <link rel="stylesheet" href="bower_components/angular-file/dist/angular-file.min.css">
@@ -37,21 +37,21 @@ angular-file/
 <link rel="stylesheet" href="bower_components/angular-file/dist/angular-file.min.js">
 ```
 
-###Code
+####Code
 
 ```js
 var myAppModule = angular.module('MyApp', ['mdr.file'])
 ```
 
-###HTML View or Templates
+####HTML View or Templates
 
-> Simple
+_Simple_
 
 ```html
 <mdr-file url="upload.php"></mdr-file>
 ```
 
-> Complete
+_Complete_
 
 ```html
 <mdr-file url="upload.php" mode="modelo" headers="{token:'shhh'}" size="5" limit="10" formats="'jpg,png,gif'" disabled="true" multiple="false" text="Arrastra o haz clic aquí"></mdr-file>
@@ -59,13 +59,11 @@ var myAppModule = angular.module('MyApp', ['mdr.file'])
 
 ##API
 
-> El parámetro recibido en el servidor es `file`
-
-###Attributes
+####Attributes
 
 Attribute | Type | Description
 --- | --- | ---
-url | `string` | *Is the path on the server where the file will be uploaded.*
+url | `string` | *Is the path on the server where the file will be uploaded.* **Note:** *The parameter received on the server is* `file`
 model | `object` | *It is the scope model where uploaded files will be saved.*
 headers | `object` | *Send headers to the server.*
 size | `number` | *Max size in MB to file.*
