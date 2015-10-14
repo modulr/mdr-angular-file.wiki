@@ -44,22 +44,32 @@ var myAppModule = angular.module('MyApp', ['mdr.file'])
 
 ###HTML View or Templates
 
+> Simple
+
 ```html
 <mdr-file url="upload.php"></mdr-file>
 ```
 
+> Complete
+
+```html
+<mdr-file url="upload.php" mode="modelo" headers="{token:'shhh'}" size="5" limit="10" formats="'jpg,png,gif'" disabled="true" multiple="false" text="Arrastra o haz clic aquí"></mdr-file>
+```
+
 ##API
+
+> El parámetro recibido en el servidor es `file`
 
 ###Attributes
 
 Attribute | Type | Description
 --- | --- | ---
 url | `string` | *Is the path on the server where the file will be uploaded.*
-model | `object` | *It is the scope response model where uploaded files will be saved.
-headers | `object` | *It is the scope response model where uploaded files will be saved.*
+model | `object` | *It is the scope model where uploaded files will be saved.*
+headers | `object` | *Send headers to the server.*
 size | `number` | *Max size in MB to file.*
 limit | `number` | *Max number files to upload.*
 formats | `string,array` | *Extensions permitted to the file.*
 text | `string` | *Text into area drag and drop.*
-multiple | `boolean` | *It is the scope response model where uploaded files will be saved.*
-disabled | `boolean` | *It is the scope response model where uploaded files will be saved.*
+multiple | `boolean` | *If required to upload a single file this attribute is marked as false, the default value is true.*
+disabled | `boolean` | *If required disable the component is marked as true.*
