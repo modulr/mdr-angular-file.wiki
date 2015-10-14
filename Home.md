@@ -28,19 +28,19 @@ angular-file/
 ####Load CSS
 
 ```html
-<link rel="stylesheet" href="bower_components/angular-file/dist/angular-file.min.css">
+<link href="angular-file/dist/angular-file.min.css">
 ```
 
 ###Load JS
 
 ```html
-<link rel="stylesheet" href="bower_components/angular-file/dist/angular-file.min.js">
+<script href="angular-file/dist/angular-file.min.js"></script>
 ```
 
 ####Code
 
 ```js
-var myAppModule = angular.module('MyApp', ['mdr.file'])
+angular.module('MyApp', ['mdr.file'])
 ```
 
 ####HTML View or Templates
