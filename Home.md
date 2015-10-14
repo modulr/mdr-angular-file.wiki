@@ -16,10 +16,10 @@
 
 ```
 angular-file/
-  ├── file.css
-  ├── file.min.css
-  ├── file.js
-  └── file.min.js
+  ├── angular-file.css
+  ├── angular-file.min.css
+  ├── angular-file.js
+  └── angular-file.min.js
 ```
 
 ##Usage
